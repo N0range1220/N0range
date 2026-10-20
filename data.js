@@ -571,7 +571,7 @@ var LINKS_DATA = [
   { title: "無職轉生~到了異世界就拿出真本事~", url: "https://pan.quark.cn/s/9fbb9b6ae8b2", category: "动漫", source: "夸克网盘" },
   { title: "雷霆三人行", url: "https://pan.quark.cn/s/30eb21237ad5", category: "动漫", source: "夸克网盘" },
 
-  // ===== 学习资料 (359) =====
+  // ===== 学习资料 (363) =====
   { title: "2024年二级建造师全网最全电子版资料", url: "https://pan.quark.cn/s/b5390c103cfc", category: "学习资料", source: "夸克网盘" },
   { title: "2025《毕业论文、毕业答辩》精选资料汇总", url: "https://pan.quark.cn/s/78837394da00", category: "学习资料", source: "夸克网盘" },
   { title: "24年中级经济师网课【基础】", url: "https://pan.quark.cn/s/8d6f08c78475", category: "学习资料", source: "夸克网盘" },
@@ -937,6 +937,10 @@ var LINKS_DATA = [
   { title: "36.【2027考研专业课】中传783+785", url: "https://pan.quark.cn/s/7dca3066672f", category: "学习资料", source: "夸克网盘", section: "各类课程" },
   { title: "37.【2027考研专业课】中传883+885 ", url: "https://pan.quark.cn/s/058820254682", category: "学习资料", source: "夸克网盘", section: "各类课程" },
   { title: "38.【2027考研专业课】振宇四大化班！", url: "https://pan.quark.cn/s/7c16eab80296", category: "学习资料", source: "夸克网盘", section: "各类课程" },
+  { title: "NISP一级模拟题_2.3.pdf", url: "https://pan.quark.cn/s/7f1cfe1fd4e1", category: "学习资料", source: "夸克网盘" },
+  { title: "CISSP认证考试指南.pdf", url: "https://pan.quark.cn/s/bba76fb7af94", category: "学习资料", source: "夸克网盘" },
+  { title: "CISSP题库850道参考.pdf", url: "https://pan.quark.cn/s/1cd558706a2e", category: "学习资料", source: "夸克网盘" },
+  { title: "cisp-pte靶场通关思路分享----综合题篇.pdf", url: "https://pan.quark.cn/s/700a34790ddd", category: "学习资料", source: "夸克网盘" },
 
   // ===== 安卓软件 (11) =====
   { title: "MT管理器 MT2.18.4.apk", url: "https://pan.quark.cn/s/2734e97e6b2e", category: "安卓软件", source: "夸克网盘" , note: "安卓逆向、解包工具"},
