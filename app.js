@@ -256,6 +256,17 @@
     if (head) head.scrollIntoView({ behavior: "smooth", block: "start" });
   });
 
+  // 域名到期倒计时（n0range.fun 到期日 2027-01-10）
+  var domainDaysEl = document.getElementById("domain-days");
+  if (domainDaysEl) {
+    var expireDate = new Date(2027, 0, 10, 0, 0, 0);
+    var daysLeft = Math.ceil((expireDate.getTime() - Date.now()) / 86400000);
+    domainDaysEl.textContent = daysLeft > 0 ? "（还剩 " + daysLeft + " 天）" : "（已到期）";
+    if (daysLeft > 0 && daysLeft <= 30) {
+      domainDaysEl.classList.add("urgent");
+    }
+  }
+
   // 横幅关闭（普通提示 + 域名迁移提醒），各自记住关闭状态
   [
     { id: "notice-banner", key: "notice_closed" },

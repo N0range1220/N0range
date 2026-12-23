@@ -188,6 +188,14 @@ body {
   border-bottom-color: #ffcf6b;
   font-weight: 600;
 }
+.notice-domain .domain-days {
+  color: #ffb020;
+  font-weight: 700;
+  font-family: var(--mono);
+}
+.notice-domain .domain-days.urgent {
+  color: #ff7a45;
+}
 
 /* 行内链接（备注/提示中的 url） */
 .inline-link {
