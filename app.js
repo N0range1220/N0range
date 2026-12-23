@@ -256,22 +256,26 @@
     if (head) head.scrollIntoView({ behavior: "smooth", block: "start" });
   });
 
-  // 横幅关闭
-  var banner = document.getElementById("notice-banner");
-  if (banner) {
+  // 横幅关闭（普通提示 + 域名迁移提醒），各自记住关闭状态
+  [
+    { id: "notice-banner", key: "notice_closed" },
+    { id: "domain-banner", key: "domain_notice_closed" }
+  ].forEach(function (cfg) {
+    var banner = document.getElementById(cfg.id);
+    if (!banner) return;
     var closeBtn = banner.querySelector(".banner-close");
     if (closeBtn) {
       closeBtn.addEventListener("click", function () {
         banner.style.display = "none";
-        try { localStorage.setItem("notice_closed", "1"); } catch (e) {}
+        try { localStorage.setItem(cfg.key, "1"); } catch (e) {}
       });
     }
     try {
-      if (localStorage.getItem("notice_closed") === "1") {
+      if (localStorage.getItem(cfg.key) === "1") {
         banner.style.display = "none";
       }
     } catch (e) {}
-  }
+  });
 
   // 快捷键：按 / 聚焦搜索框
   document.addEventListener("keydown", function (e) {
